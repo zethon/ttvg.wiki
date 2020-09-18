@@ -535,18 +535,6 @@ Sets the text to the window to `text`. There is no word-wrap functionality, but 
 
 Sets the width of the window to `width`.
 
-<hr/>
-
-### `Utils.showModal(scene, text)`
-
-This is a helper function that shows a single message. This is functionality equivalent to:
-
-```lua
-local window = scene:createModal(ModalType.Default)
-window:setText(text)
-window.exec()
-```
-
 <br/>
 
 ## 6.3 Messages Modal Windows
@@ -616,3 +604,79 @@ Returns the 0-based index of the selected option. This can also be `nil` which m
 ## 6.5 Inventory Modal Windows
 
 The *Inventory Modal Window* shows the player's inventory. This window uses the same API of the *Options Modal Window* to get the index of the selection.
+
+
+<br/>
+
+# 6. Logging
+
+Lua's logging mechanism hooks into the same logging mechanism as the C++ code, and therefore will use the same settings, logfile, etc.
+
+The functions available are:
+
+* `[void] Log.trace(text)`
+* `[void] Log.debug(text)`
+* `[void] Log.info(text)`
+* `[void] Log.warn(text)`
+* `[void] Log.error(text)`
+* `[void] Log.critical(text)`
+
+Example:
+```lua
+function scene_onInit(scene)
+    Log.info("The scene "..scene:name().." has been initialized")
+end
+```
+
+<br/>
+
+# 6. Utilities
+
+The `Utils` offers a group of helper functions.
+
+<br/>
+
+### `[void] Utils.openUrl(url)`
+
+Opens the system's default browser to the passed in `url`.
+
+<hr/>
+
+### `[void] Utils.showModal(scene, text)`
+
+Shows a single message in a modal window. The `scene` argument is the current scene.
+
+For example:
+
+```lua
+function scene_onInit(scene)
+    Utils.showModal(scene, "Welcome to the game!")
+end
+```
+
+is functionally equivalent to:
+
+```lua
+function scene_onInit(scene)
+    local window = scene:createModal(ModalType.Default)
+    window:setText("Welcome to the game!")
+    window.exec()
+end
+```
+
+<hr/>
+
+### `[bool] Utils.showYesNo(scene, text)`
+
+Shows a message in a modal window and gives the user a "Yes" or no "Option".
+
+Example:
+
+```lua
+local res = Utils.showYesNo(scene, "Would you like to continue?")
+if res then
+    -- code to continue
+else
+    -- code not to continue
+end
+```
