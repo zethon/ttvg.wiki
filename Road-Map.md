@@ -1,5 +1,3 @@
-# Road Map
-
 This document discusses long term plans for the game. 
 
 These items are in a **rough order** in which I would like to tackle them. 
