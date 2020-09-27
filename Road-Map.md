@@ -8,7 +8,7 @@ These items are in a **rough order** in which I would like to tackle them.
 
 ## Combat System
 
-The combat system will introduce NPCs and weapons into the game giving players a way to win money from fighting NPCs or possibly die. This feature wil be implemented in stages.
+The combat system will introduce NPCs and weapons into the game giving players a way to win money from fighting NPCs or possibly die. This feature will be implemented in the following stages:
 
 ### Configurable Animation
 
