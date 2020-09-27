@@ -8,7 +8,7 @@ These items are in a **rough order** in which I would like to tackle them.
 
 ## Combat System
 
-The combat system will introduce NPCs and weapons into the game giving players a way to win money from fighting NPCs or possibly die. This feature wil be implemented in stage.
+The combat system will introduce NPCs and weapons into the game giving players a way to win money from fighting NPCs or possibly die. This feature wil be implemented in stages.
 
 ### Configurable Animation
 
@@ -28,7 +28,7 @@ NPCs will roam the map much like vehicles currently do. They will also be able t
 
 ### Combative NPCs
 
-NPCs will have combative state. They will be capable of fighting the player or each other.
+NPCs will have combative state. They will be capable of fighting the player or each other. This will also introduce weapons into the game.
 
 <hr/>
 
