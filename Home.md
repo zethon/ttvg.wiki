@@ -8,3 +8,8 @@ On this wiki page you will find development information about adding content to 
 * simple
 * flexible
 
+## Pages
+
+* [[Lua Support|Lua Support]] - most of the game interacts with a Lua subsystem that can be used to control nearly all aspects of the game.
+* [[Road Map|Road Map]]
+* [[Scenes and Items|Scenes and Items]]
