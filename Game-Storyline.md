@@ -19,3 +19,15 @@ Tommy must buy a bus ticket to Venice Beach, and then use the Magic Space Vagina
 Requirements: 
 * A basic weapon system, the player would have the option to hit the Dumpster Sniper with something hard enough, or shoot him with a gun.
 
+## Mission: A Trip to Sun City
+
+Tommy must rent a pickup truck and go to Sun City, where he can seduce and attempt to marry world famous terrorist Professor Hussein. He ends up in a psych hold. 
+
+## Mission: Fill 'er Up
+
+Tommy has to put gas in Chief Covfefe's truck. 
+
+
+
+
+
