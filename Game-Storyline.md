@@ -1,5 +1,3 @@
-## This page contains spoilers
-
 ## Mission: The Magic Vagina
 
 Tommy must find the key that unlocks the box containing the magic vagina.
