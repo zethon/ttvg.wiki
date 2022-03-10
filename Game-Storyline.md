@@ -7,7 +7,7 @@ Tommy must find the key that unlocks the box containing the magic vagina.
 Tommy must find a lawyer that will take his lawsuit. Tommy must pay the lawyer at regular intervals, which if he fails, then the lawyer will quit and Tommy will have to find a new lawyer.
 
 Requirements: 
-* Some concept of time so that Items/NPCs can have triggers based purely on elapsed time and not just interaction with the player. T
+* Some concept of time so that Items/NPCs can have triggers based purely on elapsed time and not just interaction with the player.
 * Being able to save and load game state.
 
 ## Mission: The Dumpster Sniper
