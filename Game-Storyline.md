@@ -28,4 +28,12 @@ Fighting for the Magic Vagina, Tommy and Dee must duel to prove who is more wort
 Requirements:
 * A basic combat system - the player should be able to punch and kick, and also upgrade their abilities.
 
+## Mission: A Trip to Sun City
+
+Tommy must rent a pickup truck and go to Sun City, where he can seduce and attempt to marry world famous terrorist Professor Hussein. He ends up in a psych hold.
+
+## Mission: Fill 'er Up
+
+Tommy has to put gas in Chief Covfefe's truck.
+
 
