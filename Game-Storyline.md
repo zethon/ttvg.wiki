@@ -36,4 +36,9 @@ Tommy must rent a pickup truck and go to Sun City, where he can seduce and attem
 
 Tommy has to put gas in Chief Covfefe's truck.
 
+## Mission: Sell a fish tank to John Belushi
+
+Sell a fish tank to John Belushi
+
+> I'll add this. -ct
 
