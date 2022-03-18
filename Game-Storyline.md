@@ -53,4 +53,10 @@ Requirements:
 * After enough time, health will begin to decrease automatically
 * If Tommy sees the doctor before then first coughing fit, nothing happens
 
+## Earning Money - Ebay
 
+We (devs) will pick a random person on Ebay who is selling rocks IRL, we'll call him Tammy. When a player starts a new game, any time Tammy sells a rock IRL on Ebay, that money will be reflected in the game's money as well.
+
+Requirements:
+* Find a random person on Ebay selling rocks
+* Saving game state
