@@ -47,7 +47,7 @@ Sell a fish tank to John Belushi
 Tommy begins to have coughing fits that increase in frequency as the game goes on. A message saying "that cough sounds bad, you should have that looked at" will be displayed the first time, and every few coughing fits thereafter. Tommy then must go to a doctor, where he is dx'd with lung cancer and is told he needs chemo, but must pay for it. If he doesn't get chemo, then eventually the cancer will get so bad that his health points will start to decrease automatically.
 
 Requirements:
-* Need a way to interrupt when the play is running (and play a sound effect)
+* Need a way to interrupt normal gameplay (and play a sound effect)
 * After enough time in the game, Tommy will start to have coughing fits
 * Coughing fits will increase in frequency over time
 * After enough time, health will begin to decrease automatically
