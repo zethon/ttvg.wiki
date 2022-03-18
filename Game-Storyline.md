@@ -55,7 +55,7 @@ Requirements:
 
 ## Earning Money - Ebay
 
-We (devs) will pick a random person on Ebay who sells rocks IRL, for sake of this feature let's call him Tammy. When a player starts a new game, any time Tammy sells a rock IRL on Ebay, that money will be reflected in the game's money as well.
+We (devs) will pick a random person on Ebay who sells rocks IRL, for sake of this feature let's call him Tammy. When a player starts a new game, any time thereafter that Tammy sells a rock IRL on Ebay, that money will be reflected in the game's money as well. Hence if Tammy makes money, players make (in-game) money.
 
 Requirements:
 * Find a random person on Ebay selling rocks
