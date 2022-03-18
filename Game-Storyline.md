@@ -4,7 +4,7 @@ Tommy must find the key that unlocks the box containing the magic vagina.
 
 ## Mission: Bring down AMB and KF
 
-Tommy must find a lawyer that will take his lawsuit. Tommy must pay the lawyer at regular intervals, which if he fails, then the lawyer will quit and Tommy will have to find a new lawyer. Tommy will have to sure more entities (Facebook, TPD, etc), each one increasing the cost of the lawyer. 
+Tommy must find a lawyer that will take his lawsuit. Tommy must pay the lawyer at regular intervals, which if he fails, then the lawyer will quit and Tommy will have to find a new lawyer. Tommy will have to sue more entities (Facebook, TPD, etc), each one increasing the cost of the lawyer. 
 
 Requirements: 
 * Some concept of time so that Items/NPCs can have triggers based purely on elapsed time and not just interaction with the player.
