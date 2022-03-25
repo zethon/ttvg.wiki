@@ -10,13 +10,13 @@ These items are in a **rough order** in which I would like to tackle them.
 
 The combat system will introduce NPCs and weapons into the game giving players a way to win money from fighting NPCs or possibly die. This feature will be implemented in the following stages:
 
-### Configurable Animation
+<s>### Configurable Animation
 
 Currently only the `Player` and `Vehicle` objects supported animation in a convoluted manner. This functionality should be refactored to allow for configurable animated states of all kinds of objects.
 
 ### Configurable Bounds Checking
 
-Collision bounds need to be seperated from sprite bounds in a sprite sheet. These bounds will be configurable with an offset relative to the state's rectangle, and with a rectangle representing the size of the bounds rectangle.
+Collision bounds need to be seperated from sprite bounds in a sprite sheet. These bounds will be configurable with an offset relative to the state's rectangle, and with a rectangle representing the size of the bounds rectangle.</s>
 
 ### Stationary NPCs
 
