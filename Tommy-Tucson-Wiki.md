@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/zethon/ttvg/master/docs/images/screenshot1.png)
 
-__TOC__
-
 ## About
 
 Tummy Tucson is an open-ended hobo-life RPG! You live in Tucson Arizona and have just inheritered $50,000 from your parents' estate. Living in Tucson Arizona, you set out to shut down the Internet boards that have been trolling you, start a thriving rock business, and grow your inheritance until the planetary management returns. With a little dedication, you might just be able to earn a spot in eternity with the planetary royalty.
