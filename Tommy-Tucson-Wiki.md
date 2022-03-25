@@ -1,5 +1,3 @@
-# Tommy Tucson
-
 ![](https://raw.githubusercontent.com/zethon/ttvg/master/docs/images/screenshot1.png)
 
 ## About
