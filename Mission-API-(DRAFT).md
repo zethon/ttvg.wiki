@@ -1,8 +1,6 @@
 As the player completes missions throughout the game, there is a greater need to save and restore game state. One of the challenges is that a lot of state is held inside the Lua scripts where the state is not so easily saved and restored. 
 
-This proposal introduces a __Mission API__ which allows content developers to save and retrieve state about missions in the Game Engine. This state will be saved and restored when the player restarts a game. 
-
-Currently the value types for the `Mission.getMeta` and `Mission.setMeta` are still up in the air, but ideally they will automatically be cast as needed (i.e., boolean, a numeric value, or a string).
+This proposal introduces a __Mission API__ which allows content developers to save and retrieve state about missions in the game engine. This state will be saved and restored when the player restarts a game. 
 
 ## API Reference
 
