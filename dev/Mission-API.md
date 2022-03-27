@@ -1,5 +1,3 @@
-# Mission API (DRAFT)
-
 As the player completes missions throughout the game, there is a greater need to save and restore game state. One of the challenges is that a lot of state is held inside the Lua scripts where the state is not so easily saved and restored. 
 
 This proposal introduces a __Mission API__ which allows content developers to save and retrieve state about missions in the Game Engine. This state will be saved and restored when the player restarts a game. 
@@ -9,7 +7,7 @@ Currently the value types for the `Mission.getMeta` and `Mission.setMeta` are st
 ## API Reference
 <br/>
 
-### ⚙ &nbsp; `Mission.getMeta('<mission-id>', '<meta-name>')`
+### `Mission.getMeta('<mission-id>', '<meta-name>')`
 
 Retrvies the meta value of the mission's meta. The `meta-name` is unique on a per-mission basis. In other words, two different missions can have a meta of the same name.
 
@@ -27,7 +25,7 @@ local numoftries = Mission.getMeta('covefe-mission', 'numer-of-tries')
 
 <br/>
 
-### ⚙ &nbsp; `Mission.setMeta('<mission-id>', '<meta-name>', '<meta-value>')`
+### `Mission.setMeta('<mission-id>', '<meta-name>', '<meta-value>')`
 
 #### __Parameters__ 
 * `<mission-id>` - A unique identifier for the mission
@@ -44,7 +42,7 @@ Mission.setMeta('covefe-mission', 'numer-of-tries', x++)
 
 <br/>
 
-### ⚙ &nbsp; `Mission.getStatus('<mission-id>')`
+### `Mission.getStatus('<mission-id>')`
 
 #### __Parameters__ 
 * `<mission-id>` - A unique identifier for the mission
@@ -59,7 +57,7 @@ local status = Mission.getStatus('covefe-mission')
 
 <br/>
 
-### ⚙ &nbsp; `Mission.setStatus('<mission-id>', '<status-string>')`
+### `Mission.setStatus('<mission-id>', '<status-string>')`
 
 #### __Parameters__ 
 * `<mission-id>` - A unique identifier for the mission
