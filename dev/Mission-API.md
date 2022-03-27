@@ -5,7 +5,6 @@ This proposal introduces a __Mission API__ which allows content developers to sa
 Currently the value types for the `Mission.getMeta` and `Mission.setMeta` are still up in the air, but ideally they will automatically be cast as needed (i.e., boolean, a numeric value, or a string).
 
 ## API Reference
-<br/>
 
 ### `Mission.getMeta('<mission-id>', '<meta-name>')`
 
@@ -23,8 +22,6 @@ The value of the meta, or `null` if the meta has never been set
 local numoftries = Mission.getMeta('covefe-mission', 'numer-of-tries')
 ```
 
-<br/>
-
 ### `Mission.setMeta('<mission-id>', '<meta-name>', '<meta-value>')`
 
 #### __Parameters__ 
@@ -40,7 +37,6 @@ _None_
 Mission.setMeta('covefe-mission', 'numer-of-tries', x++)
 ```
 
-<br/>
 
 ### `Mission.getStatus('<mission-id>')`
 
@@ -55,7 +51,6 @@ The string value of `mission-id`'s current status that was set with `Mission.set
 local status = Mission.getStatus('covefe-mission')
 ```
 
-<br/>
 
 ### `Mission.setStatus('<mission-id>', '<status-string>')`
 
@@ -70,7 +65,6 @@ _None_
 ```lua
 Mission.setStatus('covefe-mission', 'completed')
 ```
-<br/>
 
 ## Usage
 
