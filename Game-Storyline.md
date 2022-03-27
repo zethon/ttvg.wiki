@@ -60,3 +60,7 @@ We (devs) will pick a random person on Ebay who sells rocks IRL, for sake of thi
 Requirements:
 * Find a random person on Ebay selling rocks
 * Saving game state
+
+## Mission: Weed Business
+
+One way which Tommy can make money is ito grow weed. He can try planting the weed in a garden outside, but the air in Tucson is so dry that the plants dry up and die right almost immediately. 
