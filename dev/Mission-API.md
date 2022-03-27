@@ -6,7 +6,7 @@ This proposal introduces a __Mission API__ which allows content developers to sa
 
 ### `Mission.getMeta('<mission-id>', '<meta-name>')`
 
-Retrvies the meta value of the mission's meta. The `meta-name` is unique on a per-mission basis. In other words, two different missions can have a meta of the same name.
+Retrieves the meta value of the mission's meta. The `meta-name` is unique on a per-mission basis. In other words, two different missions can have a meta of the same name.
 
 #### __Parameters__ 
 * `<mission-id>` - A unique identifier for the mission
@@ -17,7 +17,7 @@ The value of the meta, or `null` if the meta has never been set
 
 #### __Example__
 ```lua
-local numoftries = Mission.getMeta('covefe-mission', 'numer-of-tries')
+local numoftries = Mission.getMeta('covefe-mission', 'number-of-tries')
 ```
 
 ### `Mission.setMeta('<mission-id>', '<meta-name>', '<meta-value>')`
@@ -66,9 +66,9 @@ Mission.setStatus('covefe-mission', 'completed')
 
 ## Usage
 
-Suppose you want to design a mission where the player must retrived two bags of a weed for an NPC named "Pie Man", and we want the makre sure that if the player quits the game after finding one bag of weed that that accomplishment is still saved when the player restarts the game. We can use the mission's "status" to track the progress of the mission.
+Suppose you want to design a mission where the player must retrieve two bags of a weed for an NPC named "Pie Man", and we want the make sure that if the player quits the game after finding one bag of weed that that accomplishment is restored when the player restarts the game. We can use the mission's "status" to track the progress of the mission.
 
-_(Note: The code here may or may not compile, right now its only purpose is to show the idea)_
+_(Note: All code samples may or may not compile, right now its only purpose is to show the idea)_
 
 ```lua
 function onPieMan_select(scene, item)
@@ -162,3 +162,5 @@ In this example it does not matter in which order you give the NPC the items. In
 ## Notes
 
 * In this design the return type of `Mission.getMeta()` is ambiguous. It may require additional calls to get a specific type (i.e. `Mission.getMetaInt()`, `Mission.getMetaString()`, etc).
+
+* `Mission.setStatus()` and `Mission.getStatus()` may not even be required since the mission status could be stored as just another meta.
