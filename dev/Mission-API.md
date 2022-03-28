@@ -1,4 +1,5 @@
-<center><h2>Proposal</h2></center>
+<h2>Proposal</h2>
+
 As the player completes missions throughout the game, there is a greater need to save and restore game state. One of the challenges is that a lot of state is held inside the Lua scripts where the state is not so easily saved and restored. 
 
 This proposal introduces a __Mission API__ which allows content developers to save and retrieve state about missions in the game engine. This state will be saved and restored when the player restarts a game. 
