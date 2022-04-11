@@ -608,7 +608,7 @@ The *Inventory Modal Window* shows the player's inventory. This window uses the 
 
 <br/>
 
-# 6. Logging
+# Logging
 
 Lua's logging mechanism hooks into the same logging mechanism as the C++ code, and therefore will use the same settings, logfile, etc.
 
@@ -630,7 +630,32 @@ end
 
 <br/>
 
-# 6. Utilities
+# Audio
+Audio is separated into two types of audio: music and sound effects, or simply "sound". Each type has its own API, though the API calls are nearly identical.
+
+### `[void] Audio.Music.cache(audiofile)`
+This needs to be called before the audio is used. The `audiofile` parameter is the file name of the audio file relative to the resources folder. For example `Audio.Music.cache("music/intro.wav")` refers to the `music` folder under the resources folder.
+
+The `Audio.Music` namespace should be used for music (i.e. background songs).
+
+The API calls to start and stop music is:
+
+* `[void] Audio.Music.pause(audiofile)`
+* `[void] Audio.Music.play(audiofile)`
+* `[void] Audio.Music.stop(audiofile)`
+
+### `[void] Audio.Sound.cache(audiofile)`
+This needs to be called before the audio is used. The `audiofile` parameter is the file name of the audio file relative to the resources folder. For example `Audio.Sound.cache("sounds/walking.wav")` refers to the `sounds` folder under the resources folder.
+
+The `Audio.Sound` namespace should be used for sound effects and short sounds.
+
+The API calls are:
+
+* `[void] Audio.Sound.pause(audiofile)`
+* `[void] Audio.Sound.play(audiofile)`
+* `[void] Audio.Sound.stop(audiofile)`
+
+# Utilities
 
 The `Utils` offers a group of helper functions.
 
