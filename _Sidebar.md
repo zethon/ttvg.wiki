@@ -1,5 +1,4 @@
 **Getting Started**
-- [[Licensing]]
 - [[Road Map]]
 - [[Game Storyline]]
 
