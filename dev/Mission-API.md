@@ -18,7 +18,7 @@ Retrieves the meta value of the mission's meta. The `meta-name` is unique on a p
 The value of the meta, or `null` if the meta has never been set
 
 #### __Example__
-```lua
+```lua``
 local numoftries = Mission.getMeta('covefe-mission', 'number-of-tries')
 ```
 
@@ -36,7 +36,6 @@ _None_
 ```lua
 Mission.setMeta('covefe-mission', 'numer-of-tries', x++)
 ```
-
 
 ### `Mission.getStatus('<mission-id>')`
 
