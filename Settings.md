@@ -33,3 +33,10 @@ Toggles whether or not log messages for music will be enabled. Turning this on c
 #### `logs.sfx.enabled`
 
 Toggles whether or not log messages for sound effects will be enabled. Turning this on can create very verbose log files.
+
+## Default Config File
+
+This is the default configuration file that will be generated if the file does not already exist.
+
+```json:ttvg_config.example
+```

@@ -1,0 +1,6 @@
+{
+    "audio.volume.music": 0,
+    "audio.volume.sfx": 20,
+    "logs.music.enabled": false,
+    "logs.sfx.enabled": false
+}
