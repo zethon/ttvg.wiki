@@ -38,4 +38,4 @@ Toggles whether or not log messages for sound effects will be enabled. Turning t
 
 This is the default configuration file that will be generated if the file does not already exist.
 
-```json:ttvg_config.example```
+```json:src/main.cpp```
