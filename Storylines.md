@@ -4,7 +4,7 @@ This page is a place to put any ideas for stories or missions for the game. Once
 
 # Storyline
 
-The Galatic Landlords will soon lift the quarantine on Earth, and only planetary royalty will be spared an enternity of misery on Mars. To prove their righteousness, the player must bring down their nemeses, the evil users of Another Message Board (AMB). To do this the player must  hire a competent lawyer willing to sure the users and have the forum shut down for good! But it won't be cheap! The player must find various ways to earn money ensuring the lawyer can file the paperwork and stop AMB. Once that is done, the player will have earned a spot along side the Galactic Landlords.
+The Galactic Landlords will soon lift the quarantine on Earth, and only planetary royalty will be spared an eternity of misery on Mars. To prove their righteousness, the player must bring down their nemeses, the evil users of Another Message Board (AMB). To do this the player must  hire a competent lawyer willing to sure the users and have the forum shut down for good! But it won't be cheap! The player must earn money to pay the legal fees and stop AMB. Once that is done, the player will have earned a spot along side the Galactic Landlords as Planetary Royalty.
 
 # Missions
 
