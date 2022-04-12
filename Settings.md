@@ -38,5 +38,11 @@ Toggles whether or not log messages for sound effects will be enabled. Turning t
 
 This is the default configuration file that will be generated if the file does not already exist.
 
-```json:src/main.cpp
+```json:ttvg_config.example
+{
+    "audio.volume.music": 0,
+    "audio.volume.sfx": 20,
+    "logs.music.enabled": false,
+    "logs.sfx.enabled": false
+}
 ```
