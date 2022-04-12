@@ -4,7 +4,7 @@
 
 **For Users**
 - [[Gameplay Manual]]
-- [[Configuration]]
+- [[Settings]]
 - [[Console Options]]
 
 **For Developers**
