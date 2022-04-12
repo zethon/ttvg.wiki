@@ -2,9 +2,9 @@
 - [[Road Map]]
 - [[Game Storyline]]
 
-**For Gamers**
+**For Users**
 - [[Gameplay Manual]]
-- [[Configuration]]
+- [[Configuration and Program Options]]
 
 **For Developers**
 - [[Lua Support]]
