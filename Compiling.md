@@ -2,7 +2,7 @@
 
 Compiling Tommy Tucson requires:
 
-* C++17 compiler
+* C++17 (gcc, clang or msvc)
 * [CMake 3.20+](https://cmake.org)
 * [git-scm](https://git-scm.com/)
 * [git lfs](https://git-lfs.github.com/)
