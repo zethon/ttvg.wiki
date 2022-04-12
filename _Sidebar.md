@@ -4,7 +4,8 @@
 
 **For Users**
 - [[Gameplay Manual]]
-- [[Configuration and Program Options]]
+- [[Configuration]]
+- [[Program Options]
 
 **For Developers**
 - [[Lua Support]]
