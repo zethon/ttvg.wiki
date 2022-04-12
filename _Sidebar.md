@@ -1,4 +1,5 @@
 **Getting Started**
+- [[Home]]
 - [[Game Storyline]]
 - [[Road Map]]
 
