@@ -1,6 +1,6 @@
 **Getting Started**
-- [[Road Map]]
 - [[Game Storyline]]
+- [[Road Map]]
 
 **For Users**
 - [[Gameplay Manual]]
