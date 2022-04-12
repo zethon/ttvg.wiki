@@ -1,5 +1,3 @@
-# Settings
-
 ## Overview
 
 The default settings file is named `.ttvg_config` and is located in the user's home directoy. These locations are typically in the following folders on each OS:
