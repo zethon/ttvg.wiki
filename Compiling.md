@@ -1,7 +1,15 @@
 # How to Compile 
 
-## Windows
+Compiling Tommy Tucson requires:
 
-## macOS
+* C++17 compiler
+* [CMake 3.20+](https://cmake.org)
+* [git-scm](https://git-scm.com/)
+* [git lfs](https://git-lfs.github.com/)
+* [conant 1.45+](https://conan.io/)
 
-## Linux
+Details for compiling on each OS can be found at:
+
+* [[Compiling on Windows]]
+* [[Compiling on macOS]]
+* [[Compiling on Linux]]
