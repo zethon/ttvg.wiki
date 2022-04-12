@@ -5,7 +5,7 @@
 **For Users**
 - [[Gameplay Manual]]
 - [[Configuration]]
-- [[Program Options]]
+- [[Console Options]]
 
 **For Developers**
 - [[Lua Support]]
