@@ -1,3 +1,7 @@
+This page is a place to put any ideas for stories or missions for the game. Once we come up with a definitive list of missions for the player to complete in order to win the game, we wil create another page.
+
+<hr/>
+
 ## Mission: The Magic Vagina
 
 Tommy must find the key that unlocks the box containing the magic vagina.
