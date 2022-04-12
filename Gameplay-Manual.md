@@ -21,7 +21,7 @@
 `.` - Toggle HUD
 
 ## Debug Actions
-_These actions are only enabled in developer mode_<br/>
+_These actions are only enabled in developer mode_<br/><br/>
 `H` - Show/Hide collision boxes<br/>
 `[` - Decrease health by 10<br/>
 `]` - Increase health by 10<br/>
