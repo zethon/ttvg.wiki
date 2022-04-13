@@ -1,12 +1,10 @@
 # 0. Introduction
 
-**This feature is a work in progress**. 
+Lua support makes it easier to add content to the game. This document explains the Lua API and gives examples of how to extend the game using the Lua framework supported in the game.
 
-Lua support makes it easier for the community to add content to the game. This document talks about the Lua API and gives examples of how to extend the game using Lua.
+# 1. Scenes
 
 Every scene has a *&lt;scene-name&gt;.lua* file which resides in `resources/lua` folder. This Lua file contains all code that is used by the scene and the scene's components. 
-
-# 1. Scenes Events
 
 Scenes will emit three events that can be caught in Lua. These are: `onInit`, `onEnter` and `onExit`. These are the default names and will be called automatically when the event is triggered. The names can be overriden using the JSON configuration like so:
 
