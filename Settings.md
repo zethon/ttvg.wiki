@@ -40,8 +40,8 @@ This is the default configuration file that will be generated if the file does n
 
 ```json:ttvg_config.example
 {
-    "audio.volume.music": 0,
-    "audio.volume.sfx": 20,
+    "audio.volume.music": 100,
+    "audio.volume.sfx": 100,
     "logs.music.enabled": false,
     "logs.sfx.enabled": false
 }
