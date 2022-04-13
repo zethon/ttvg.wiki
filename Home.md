@@ -19,6 +19,6 @@ The design strives to be:
 ## Pages
 
 * [[Storylines]]
-* [[Lua Support|Lua Support]] - most of the game interacts with a Lua subsystem that can be used to control nearly all aspects of the game.
+* [[Lua Support|Lua Support]]
 * [[Road Map|Road Map]]
 * [[Scenes and Items|Scenes and Items]]
