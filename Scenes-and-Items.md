@@ -60,7 +60,8 @@ Example:
     "position": { "x": 0, "y": 0 },
     "scale": { "x": 2.25, "y": 2.25 },
     "tiles": { "x": 16, "y": 16 },
-    "camera": "fixed"
+    "camera": "fixed",
+    "zoom": {"min": 0.25, "max": 2.5}
 }
 ```
 
@@ -69,7 +70,10 @@ Example:
 * `tiles` - The tilesize for the map. For compatibility purposes, this should match up with the tilesize defined by in the PNG's corresponding TMX file.
 * `camera` (optional) - Defines the behavior of the viewport. Default is `fixed`.
     * `fixed` - The viewport will never move. This means that if the image is bigger than the screen then the player can walk off the edge of the screen. Usually "fixed" should be used with a `scale` or `auto`.
-    * `follow` - The viewport will follow the player as the avatar moves about the screen if the background is bigger than the window. 
+    * `follow` - The viewport will follow the player as the avatar moves about the screen if the background is bigger than the window.
+* `zoom` (optional) - Defines the min and max zoom level. Both `min` and `max` must be defined for these settings to have any effect. Default is no zoom (i.e. `"zoom": {"min": 1, "max": 1}`)
+    * `min` - The minimum zoom level. This controls how "big" the map can be.
+    * `max` - The maximum zoom level. This controls how far in you can zoom.
 
 ### Player Information
 
